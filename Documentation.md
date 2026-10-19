@@ -38,7 +38,7 @@ We will also work closely with our customers to keep the camera data up to date 
 
 **Sketch**
 
-![]()
+<a href="https://ibb.co/tpthk2K7"><img src="https://i.ibb.co/1G5nhXQD/sketch.png" alt="sketch" border="0"></a>
 
 ---
 
