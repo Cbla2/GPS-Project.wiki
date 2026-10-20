@@ -98,6 +98,12 @@ Bitiya Moges
 
 User story: My route has a path that is too time-consuming to not be worth avoiding every single Flock camera. The normal route that doesn’t take Flock cameras could take 5 minutes, while the route that avoids them could take 20 minutes.
 
+Caroline Barfield User story:
+
+Before: A user wants to avoid flock camera on their drive to GMU. They keep DeFlock open on one tab and Google Maps in another to compare them street by street. This can take a long time and can still miss cameras. 
+
+After: The user enters the campus address and the app shows the cameras and route around them in one area. Planning the drive this way will be quicker than manually checking every route using DeFlock and Google Maps.
+
 See Team 6
 
 Jaeden Farquhar
