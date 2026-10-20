@@ -134,11 +134,9 @@ Team 5
 
 **5.** **Approach/alerts:**
 
-**Target**: Audio/vibration warning when nearing a camera.
+**Target**: Drivers are notified when they approach a flock camera.
 
-Importance to the customer: similar to when Apple Maps or Google Maps notifies users of speed checks, the application can alert a user of a flock camera. 
-
-User story: I personally won't check an app until I receive notifications. 
+Importance to the customer: similar to when Apple Maps or Google Maps notifies users of speed checks, the application can alert a user of a flock camera. Drivers can't watch the map while driving.
 
 ---
 
@@ -156,11 +154,6 @@ Team 6
 
 **Importance to the Customer:** It is important since it could get annoying when the routing takes a “worst case scenario” to the extreme when you could have arrived at your destination 15 minutes earlier if the user had passed a single Flock Camera. Having an adjustable slider for the importance of saving time by sacrificing passing some Flock cameras could be beneficial for the user.
 
----
-
-User story:
-
----
 
 ---
 
