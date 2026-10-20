@@ -197,7 +197,7 @@ Team 6
 
 **Caroline**
 
-- Feature 3 + and user story (GitHub).
+- Feature 1 + and user story (GitHub).
 
 - Rationale for building the system and solution.
 
