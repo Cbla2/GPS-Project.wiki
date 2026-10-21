@@ -94,7 +94,7 @@ This is our best feature because we will be using data from a website that shows
 
 > The app has a button where users can submit a report. It will also show a pop-up asking users to verify whether a camera is still there or not. This will help keep our camera information up to date and prevent users from taking longer routes because of incorrect information. 
 
-Team 3
+_Team 3_
 
 ### **3. Search Area:** Users can search for an area and see where the nearest Flock cameras are.
 
@@ -102,7 +102,7 @@ Team 3
 
 **Importance to the Customer:** It provides transparency for the community and makes it easier for people to raise concerns or speak out against surveillance cameras.
 
-Team 4
+_Team 4_
 
 ### **4. Current Location:** Show where the user is currently located and how far the cameras are from them.
 
@@ -110,7 +110,7 @@ Team 4
 
 **Importance to the Customer:** It helps people become more aware of cameras around them and how close they are, without having to search for their location manually.
 
-Team 5
+_Team 5_
 
 ### **5.** **Approach/alerts:**
 
@@ -124,7 +124,7 @@ Team 5
 
 >**After:** The student opens the app before driving and when they arrive at GMU and they approach a flock camera, the app gives a vibration or audio alert. This lets the students know there is a flock camera nearby without having to keep checking their phone while driving.
 
-Team 6
+_Team 6_
 
 ### **6. Adjustable** **slider:**
 
@@ -153,10 +153,10 @@ Team 6
 
 **Task 9:** Bug fixes and demo preparations.
 
-**How this plan provides the MVP**
+### **How this plan provides the MVP**
 
 Tasks 2-4 lets users see cameras around them which covers the user story for camera location by collecting camera data from OpenStreetMap. Tasks 5-6 let the users get a lower camera route. Task 7 shows camera count and travel time so users can balance the two. Together, these tasks satisfy the user's story.	
 
-**How we prioritized**
+### **How we prioritized**
 
 Camera location and best routing are the highest priority because every feature depends on its camera data and map, which delivers the app’s core value on its own.
