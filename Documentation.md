@@ -1,16 +1,12 @@
-**Deliverable 01**
----
+# **Deliverable 01**
+
 ## **System Overview**
 Our GPS app is a navigation system that uses Flock camera data and US map data to locate the user or a location entered by the customer, whether they are traveling or just checking an area for cameras. Our app will also have features that make it easier for customers to find cameras and choose routes with fewer cameras.
 
 We will also work closely with our customers to keep the camera data up to date by allowing them to add or report cameras. This way, customers can contribute to the app while also benefiting from the information provided by other users.
 
-**Sketch**
-
----
 
 <a href="https://ibb.co/tpthk2K7"><img src="https://i.ibb.co/1G5nhXQD/sketch.png" alt="sketch" border="0"></a>
-
 ---
 
 ## **Rationale for building the system**
@@ -32,9 +28,6 @@ We will also work closely with our customers to keep the camera data up to date 
 
 User stories guided our rationale by illustrating what the user's motivation might be for using our product aside from our motivation for building the product. We outlined potential user values such as transparency, privacy, efficiency, customization, and convenience. Users may want to be aware of cameras and information about them, avoid cameras, arrive at their destination in a reasonable time frame, choose travel routes with different tradeoffs, and have an intuitive interface in doing so. 
 
----
-
----
 
 ## **Methodology Used**
 
@@ -48,7 +41,6 @@ We came up with the requirements by brainstorming how the practices of other sim
 | Working software over comprehensive documentation | >Design/build by feature as opposed to by system | >Helps define features and functionalities  | >Potentially Shippable Product Increment |
 | Customer collaboration over contract negotiation | >Feature produce client-valued function | >Characterizing stakeholders | >Customer approval of small releases |
 | Responding to change over following a plan | >Overall model has more shape than content>Model appended during feature design | >Indicating priority>User stories may evolve or increase | >Continuous integration>Small releases>Sprint backlog |
----
 
 ## **Requirements Engineering as Addressing User Needs**
 
@@ -140,7 +132,6 @@ Team 6
 
 **Importance to the Customer:** It is important since it could get annoying when the routing takes a “worst case scenario” to the extreme when you could have arrived at your destination 15 minutes earlier if the user had passed a single Flock Camera. Having an adjustable slider for the importance of saving time by sacrificing passing some Flock cameras could be beneficial for the user.
 
----
 
 ## **Minimum** **Viable Product (MVP) Project Management**
 
