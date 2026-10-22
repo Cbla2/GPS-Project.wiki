@@ -56,7 +56,9 @@ This is our best feature because we will be using data from a website that shows
 
 **User story:** Jaeden Farquhar 
 
-My route has a path that is too time-consuming to not be worth avoiding every single Flock camera. The normal route that doesn’t take Flock cameras could take 5 minutes, while the route that avoids them could take 20 minutes.
+>**Before:** My route has a path that is too time-consuming to not be worth avoiding every single Flock camera. The normal route that doesn’t take Flock cameras could take 5 minutes, while the route that avoids them could take 20 minutes.
+
+>**After:** The user can have the option to sacrifice passing some cameras for faster arrival.
 
 **User Story:** Caroline Barfield
 
