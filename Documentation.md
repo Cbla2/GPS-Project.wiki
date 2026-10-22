@@ -54,7 +54,9 @@ We came up with the requirements by brainstorming how the practices of other sim
 
 This is our best feature because we will be using data from a website that shows where Flock cameras are in an area, but it doesn't show users how to avoid them. Our app will make it easier for users to find a route with fewer cameras without spending minutes or even hours trying to figure it out themselves. This way, users can focus more on the road instead of worrying about avoiding cameras.
 
-**User story:** My route has a path that is too time-consuming to not be worth avoiding every single Flock camera. The normal route that doesn’t take Flock cameras could take 5 minutes, while the route that avoids them could take 20 minutes.
+**User story:** Jaeden Farquhar 
+
+My route has a path that is too time-consuming to not be worth avoiding every single Flock camera. The normal route that doesn’t take Flock cameras could take 5 minutes, while the route that avoids them could take 20 minutes.
 
 **User Story:** Caroline Barfield
 
