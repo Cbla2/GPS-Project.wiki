@@ -16,8 +16,16 @@
 
 ## Implementation Summary
 **Index.html**
+Main page includes map, search layout, recent destinations and a menu button. 
+
 **camera.html**
+
 **routes.html**
+
 **navigate.html**
+
 **menu.html**
+A menu of buttons for Recent Trips, Add or Report Camera, and Settings.
+
 **style.css**
+Defines the styling of the HTML components.
