@@ -39,4 +39,4 @@ We are planning on adding more pages, and it will focus on Camera Avoidance Rout
 - https://github.com/Cbla2/GPS-Project/issues/17
 - https://github.com/Cbla2/GPS-Project/issues/19
 
-Also, the buttons on menu.html do not currently do anything, so there will be pages made for "Saved Trips," "Add or report a camera," and "Settings" (which the GTA suggested a type of menu should be added).
+Also, the buttons on menu.html do not currently do anything, so there will be pages made for "Saved Trips," "Add or report a camera," and "Settings." It will just be the pages and not any kind of backend work until a later sprint.
