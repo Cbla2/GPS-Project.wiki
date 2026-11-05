@@ -16,6 +16,8 @@
 ## Changes from the original diagram (https://github.com/Cbla2/GPS-Project/wiki/Documentation)
 It is a lot more organized, easier, and more in-depth to describe the flow, and there are new nodes that have been added, such as "view home page" and "view recent trips." Some things that were originally grouped in the original have been separated, like "set destination" being separated into "search for a destination" and "select destination" (As selecting a destination may not involve search input; i.e. selecting from recent trips). Additionally has new extends and includes relationships to reduce clutter as well as clarify relationships for GPS Service and Camera Data Service. 
 
+The revised use case diagram connects to our camera map feature and its five functionailities. Page layout(https://github.com/Cbla2/GPS-Project/issues/21) relates to viewing the home page, route options, and navigation menu, Camera Markers and Details(https://github.com/Cbla2/GPS-Project/issues/22) relates to viewing the flock camera locations and selecting cameras to see more information, Home screen and search menu(https://github.com/Cbla2/GPS-Project/issues/23) relates to searchinf for destinations,selecting a destination, and viewing recent trips. The driving screen(https://github.com/Cbla2/GPS-Project/issues/24) relates to the starting navigation, viewing the chosen route, and displaying a flock camera warning. Shared style fixes(https://github.com/Cbla2/GPS-Project/issues/25) supports the different screens by keeping the layout and text readable. These functionalities connect the use cases in our revised diagram to the pages we developed in Sprint 1.
+
 ## Relationships
 
 ## Implementation Summary
