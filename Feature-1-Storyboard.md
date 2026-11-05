@@ -24,4 +24,8 @@ Nothing to revise aside from creating a prototype similar to our storyboard and 
 
 ## **GTA mid sprint feedback and next plan**
 
-Discussed assigning each member a issue and what language we would use for the backend. We plan to discuss which language to use as it depends on what everyone is comfortable with. We're tentatively planning on using Node.js
+Discussed assigning each member a issue and what language we would use for the backend. We plan to discuss which language to use as it depends on what everyone is comfortable with. We're tentatively planning on using Node.js. It will be focused on the Camera Avoidance Routing, which include these user stories:
+https://github.com/Cbla2/GPS-Project/issues/4
+https://github.com/Cbla2/GPS-Project/issues/8
+https://github.com/Cbla2/GPS-Project/issues/17
+https://github.com/Cbla2/GPS-Project/issues/19
