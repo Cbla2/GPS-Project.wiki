@@ -9,7 +9,7 @@
 -Readable styling.
 
 ## Revised Use Case Diagram Sprint 1
-<img width="961" height="1662" alt="image" src="https://github.com/user-attachments/assets/df82f222-27b0-46e8-8390-c9835611f663" />
+<img width="961" height="1662" alt="image" src="https://github.com/user-attachments/assets/6e6aea7b-1134-41d0-9953-cd6f04c9eaf1" />
 
 ## Changes from the original diagram
 
@@ -17,11 +17,11 @@
 
 ## Implementation Summary
 
-Index.html: Home screen with camera map, clickable camera markers, Route 28 camera count, destination search, and recent trips.
+index.html: Home screen with camera map, clickable camera markers, Route 28 camera count, destination search, and recent trips.
 
-Camera.html: Details card for a tapped camera. Shows its operator, location, and data source.
+camera.html: Details card for a tapped camera. Shows its operator, location, and data source.
 
-route-menu.html: Route options shows each routes travel time and camera count. Tapping the route opens the driving screen.
+route-menu.html: Route options show each route's travel time and camera count. Tapping the route opens the driving screen.
 
 navigate.html: Driving screen showing the chosen route and "camera ahead" banner, with an End button back to the map.
 
@@ -30,3 +30,11 @@ menu.html: Navigation menu for saved trips, add or report a camera, and settings
 style.css: Colors, layout, and styling for all pages.
 
 map.css: Styles for the camera map and camera details page.
+
+## Features for Next Sprint:
+We are planning on adding more pages, and it will focus on Camera Avoidance Routing, which includes these user stories:
+- https://github.com/Cbla2/GPS-Project/issues/4
+- https://github.com/Cbla2/GPS-Project/issues/8
+- https://github.com/Cbla2/GPS-Project/issues/17
+- https://github.com/Cbla2/GPS-Project/issues/19
+Also, the buttons on menu.html do not currently do anything, so there will be pages made for "Saved Trips," "Add or report a camera," and "Settings" (which the GTA suggested a type of menu should be added).
