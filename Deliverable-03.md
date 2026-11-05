@@ -9,7 +9,7 @@
 -Readable styling.
 
 ## Revised Use Case Diagram Sprint 1
-<img width="961" height="1662" alt="image" src="https://github.com/user-attachments/assets/6e6aea7b-1134-41d0-9953-cd6f04c9eaf1" />
+<img width="961" height="1662" alt="image" src="https://github.com/user-attachments/assets/df82f222-27b0-46e8-8390-c9835611f663" />
 
 ## Changes from the original diagram
 
