@@ -5,9 +5,7 @@
 
 
 ## **Revised Use Case Diagram Sprint 1**
-to present and explain the use case diagram changes, and
-refer to their related features or functionalities (with a link to the issue containing the
-feature). Nothing to revise aside from creating a prototype similar to our storyboard and handling different use cases such as travel time vs avoiding max number of cameras.
+Nothing to revise aside from creating a prototype similar to our storyboard and handling different use cases such as travel time vs avoiding max number of cameras.
 
 ## **Implementation Summary**
 * Index.html: Home screen with camera map, clickable camera markers, Route 28 camera count, destination search, and recent trips.
