@@ -7,6 +7,19 @@
 ## **Revised Use Case Diagram Sprint 1**
 to present and explain the use case diagram changes, and
 refer to their related features or functionalities (with a link to the issue containing the
-feature
+feature). Nothing to revise aside from creating a prototype similar to our storyboard and handling different use cases such as travel time vs avoiding max number of cameras.
 
 ## **Implementation Summary**
+* Index.html: Home screen with camera map, clickable camera markers, Route 28 camera count, destination search, and recent trips.
+
+* Camera.html: Details card for a tapped camera. Shows its operator, location, and data source.
+
+* route-menu.html: Route options shows each routes travel time and camera count. Tapping the route opens the driving screen.
+
+* navigate.html: Driving screen showing the chosen route and "camera ahead" banner, with an End button back to the map.
+
+* menu.html: Navigation menu for saved trips, add or report a camera, and settings.
+
+* style.css: Colors, layout, and styling for all pages.
+
+* map.css: Styles for the camera map and camera details page.
