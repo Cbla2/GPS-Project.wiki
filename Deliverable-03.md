@@ -15,21 +15,17 @@
 ## Relationships
 
 ## Implementation Summary
-**Index.html**
 
-* Main page includes map, search layout, recent destinations and a menu button. 
+Index.html: Home screen with camera map, clickable camera markers, Route 28 camera count, destination search, and recent trips.
 
-**camera.html**
+Camera.html: Details card for a tapped camera. Shows its operator, location, and data source.
 
-**route-menu.html**
-* Displays route options for the selected trip and their details.  
+route-menu.html: Route options shows each routes travel time and camera count. Tapping the route opens the driving screen.
 
-**navigate.html**
+navigate.html: Driving screen showing the chosen route and "camera ahead" banner, with an End button back to the map.
 
-**menu.html**
+menu.html: Navigation menu for saved trips, add or report a camera, and settings.
 
-* A menu of buttons for Recent Trips, Add or Report Camera, and Settings.
+style.css: Colors, layout, and styling for all pages.
 
-**style.css**
-
-* Defines visual styling for the HTML components.
+map.css: Styles for the camera map and camera details page.
