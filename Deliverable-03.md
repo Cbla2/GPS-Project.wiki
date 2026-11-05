@@ -8,6 +8,8 @@
 
 - Readable styling.
 
+- Node.js ended up being too much of a commitment, so we decided to do HTML/CSS since that was more familiar to everyone.
+
 ## Revised Use Case Diagram Sprint 1
 <img width="961" height="1662" alt="image" src="https://github.com/user-attachments/assets/6e6aea7b-1134-41d0-9953-cd6f04c9eaf1" />
 
