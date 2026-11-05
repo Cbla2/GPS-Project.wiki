@@ -1,3 +1,5 @@
+Current project link, since it's currently broken (it's not able to link to the repo for some reason): https://github.com/users/jfarquh/projects/8
+
 ## Challenges
 
 - Showing our camera markers on the map. Google Maps doesn't let us add clickable markers or link them to our pages.
