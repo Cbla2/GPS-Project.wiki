@@ -26,4 +26,4 @@ feature). Nothing to revise aside from creating a prototype similar to our story
 
 ## **GTA mid sprint feedback and next plan**
 
-Discussed assigning each member a issue and what language we would use for the backend. We plan to discuss which language to use as it depends on what everyone is comfortable with. 
+Discussed assigning each member a issue and what language we would use for the backend. We plan to discuss which language to use as it depends on what everyone is comfortable with. We're tentatively planning on using Node.js
