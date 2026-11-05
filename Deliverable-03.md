@@ -21,7 +21,8 @@
 
 **camera.html**
 
-**routes.html**
+**route-menu.html**
+* Displays route options for the selected trip and their details.  
 
 **navigate.html**
 
