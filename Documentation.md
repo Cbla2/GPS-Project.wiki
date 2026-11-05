@@ -31,7 +31,7 @@ User stories guided our rationale by illustrating what the user's motivation mig
 
 ## **Methodology Used**
 
-We came up with the requirements by brainstorming how the practices of other similar products could be applicable to our unique motivations. We then evaluated requirements based on the value they’d bring to the users by creating user stories. 
+We came up with the requirements by brainstorming how the practices of other similar products could be applicable to our unique motivations. We then evaluated requirements based on the value they’d bring to the users by creating user stories. #21
 # *Focusing on* *core* *agile values*
 
 
