@@ -11,7 +11,7 @@
 - Node.js ended up being too much of a commitment, so we decided to use HTML and CSS since that was more familiar to everyone.
 
 ## Revised Use Case Diagram Sprint 1
-<img width="961" height="1662" alt="image" src="https://github.com/user-attachments/assets/6e6aea7b-1134-41d0-9953-cd6f04c9eaf1" />
+<img width="1322" height="1602" alt="image" src="https://github.com/user-attachments/assets/b7144249-472b-4cd8-b089-4ba57b75878d" />
 
 ## Changes from the original diagram (https://github.com/Cbla2/GPS-Project/wiki/Documentation)
 It is a lot more organized, easier, and more in-depth to describe the flow, and there are new nodes that have been added, such as "view home page" and "view recent trips." Some things that were originally grouped in the original have been separated, like "set destination" being separated into "search for a destination" and "select destination."
