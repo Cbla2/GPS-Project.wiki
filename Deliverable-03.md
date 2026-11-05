@@ -14,7 +14,7 @@
 <img width="1322" height="1602" alt="image" src="https://github.com/user-attachments/assets/b7144249-472b-4cd8-b089-4ba57b75878d" />
 
 ## Changes from the original diagram (https://github.com/Cbla2/GPS-Project/wiki/Documentation)
-It is a lot more organized, easier, and more in-depth to describe the flow, and there are new nodes that have been added, such as "view home page" and "view recent trips." Some things that were originally grouped in the original have been separated, like "set destination" being separated into "search for a destination" and "select destination."
+It is a lot more organized, easier, and more in-depth to describe the flow, and there are new nodes that have been added, such as "view home page" and "view recent trips." Some things that were originally grouped in the original have been separated, like "set destination" being separated into "search for a destination" and "select destination" (As selecting a destination may not involve search input; i.e. selecting from recent trips). Additionally has new extends and includes relationships to reduce clutter as well as clarify relationships for GPS Service and Camera Data Service. 
 
 ## Relationships
 
