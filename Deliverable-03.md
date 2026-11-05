@@ -2,7 +2,7 @@
 
 -Showing our camera markers on the map. Google Maps doesn't let us add clickable markers or link them to our pages.
 
--Matching the story board. 
+-Matching the storyboard. 
 
 -Working on shared files.
 
@@ -11,7 +11,8 @@
 ## Revised Use Case Diagram Sprint 1
 <img width="961" height="1662" alt="image" src="https://github.com/user-attachments/assets/6e6aea7b-1134-41d0-9953-cd6f04c9eaf1" />
 
-## Changes from the original diagram
+## Changes from the original diagram (https://github.com/Cbla2/GPS-Project/wiki/Documentation)
+It is a lot more organized, easier, and more in-depth to describe the flow, and there are new nodes that have been added, such as "view home page" and "view recent trips." Some things that were originally grouped in the original have been separated, like "set destination" being separated into "search for a destination" and "select destination."
 
 ## Relationships
 
