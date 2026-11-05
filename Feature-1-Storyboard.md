@@ -23,3 +23,7 @@ feature). Nothing to revise aside from creating a prototype similar to our story
 * style.css: Colors, layout, and styling for all pages.
 
 * map.css: Styles for the camera map and camera details page.
+
+## **GTA mid sprint feedback and next plan**
+
+Discussed assigning each member a issue and what language we would use for the backend. We plan to discuss which language to use as it depends on what everyone is comfortable with. 
