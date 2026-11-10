@@ -1,5 +1,3 @@
-# **Deliverable 01**
-
 ## **System Overview**
 Our GPS app is a navigation system that uses Flock camera data and US map data to locate the user or a location entered by the customer, whether they are traveling or just checking an area for cameras. Our app will also have features that make it easier for customers to find cameras and choose routes with fewer cameras.
 
