@@ -20,6 +20,8 @@ After setting up the server, Caroline assigned tasks:
 
 * Mia: Camera count functionality (40% cameraController.js, 30% CameraRepository.js, 20% CameraServer.js, script in index.html)
 
+*Caroline: Server setup, folder structure, and camera details diagram. 
+
 ## Software Reuse
 
 * Referenced Carolines coding structures to make my amendments in the Service files and referenced the camera.html script to figure out my index.html script. It was useful to narrow down how to familiarize myself with the new technology and it kept the code consistent. - Mia
