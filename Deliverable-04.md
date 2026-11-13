@@ -23,6 +23,9 @@ After setting up the server, Caroline assigned tasks:
 *Caroline: Server setup, folder structure, and camera details diagram. 
 *Keerthi: Camera ahead alert functionality: AlertService.js(100%), alertController.js(100%), updated app.js(15%), updated navigate.html(100%)
 
+
+Bitiya:I completed all my assigned tasks for the Routes feature, RouteService, RouteRepository, routeController, route-menu.html, and all 4 required diagrams.
+
 ## Software Reuse
 
 * Referenced Carolines coding structures to make my amendments in the Service files and referenced the camera.html script to figure out my index.html script. It was useful to narrow down how to familiarize myself with the new technology and it kept the code consistent. - Mia
