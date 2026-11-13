@@ -1,5 +1,7 @@
 ## Change log
 
+* Requirements change: display map camera count before route is selected. Identified during implementation step. Accommodated in accordance with the first sequence diagram <a href="https://github.com/Cbla2/GPS-Project/wiki/Camera-Count-Subsystem-Diagrams"> here.
+
 ## Technology used
 
 * Node.js
