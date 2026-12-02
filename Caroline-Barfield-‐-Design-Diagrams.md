@@ -3,6 +3,7 @@
 ### Nearby Cameras Diagrams
 
 <p align="center">
+
   <img width="450" alt="Nearby cams diagrams -1" src="https://github.com/user-attachments/assets/e203e891-2d94-40fb-826f-4600edc26edf" />
   <img width="450" alt="Nearby cams diagrams -2" src="https://github.com/user-attachments/assets/cf751b9e-0a05-4cdc-ac8d-e9b6165140e1" />
 </p>
