@@ -8,3 +8,5 @@ Jaeden - Removed the "Add/Report Cameras" button in menu.html since the adding a
 # Software Reuse
 
 # Agreement minutes with the GTA
+
+# Takeaways from UX design, software design and implementation
