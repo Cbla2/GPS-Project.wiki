@@ -35,7 +35,7 @@
 
 ### Mia:
 
-- Implemented the list view, leaflet userIcon location tracking, and integrated geographical distance calculations (40% of index.html)
+- Implemented the list view, leaflet userIcon location tracking, and integrated geographical distance calculations (40% of index.html and 25% of style.css)
 - 4 design diagrams
 
 ### Bitiya:
