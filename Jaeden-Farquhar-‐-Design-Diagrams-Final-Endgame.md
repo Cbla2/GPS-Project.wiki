@@ -1,4 +1,4 @@
-# Camera report
+# Camera add/report diagram
 ### 1. Conceptual class diagram
 <a href="https://postimg.cc/1V5FR3Tv"><img src="https://i.postimg.cc/Hnb92Jt1/conceptual.png" alt="conceptual" border="0"></a>
 
