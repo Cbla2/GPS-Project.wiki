@@ -1,9 +1,9 @@
 # Changelog
-Jaeden - Removed the "Add/Report Cameras" button in menu.html and relocated adding and reporting to camera.html. It felt more intuitive to put it in the menu that already detects a specific camera.
+**Jaeden -** Removed the "Add/Report Cameras" button in menu.html and relocated adding and reporting to camera.html. It felt more intuitive to put it in the menu that already detects a specific camera.
 
-Bitiya - Added search and filter functionality to the nearby cameras list. Users can search by operator or manufacturer and filter by distance radius or known/unknown operators.
+**Bitiya -** Added search and filter functionality to the nearby cameras list. Users can search by operator or manufacturer and filter by distance radius or known/unknown operators.
 
-Caroline - Replaced the dummy camera list with real ALPR camera data from OpenStreetMap and changed the map to leaflet. Also added download.js and importCameras.js so anyone can rebuild the database.
+**Caroline -** Replaced the dummy camera list with real ALPR camera data from OpenStreetMap and changed the map to leaflet. Also added download.js and importCameras.js so anyone can rebuild the database.
 
 
 # Technology used
@@ -32,6 +32,22 @@ Caroline - Replaced the dummy camera list with real ALPR camera data from OpenSt
 - Fixes to cameras near me (CameraService.getNearbyCameras 30%)
 - 8 design diagrams
 
+### Mia:
+
+### Bitiya:
+
+### Jaeden:
+
+### Keerthi:
+
+## Code approvals:
+- Mia's list view: approved and merged by Bitiya (PR #50)
+- Bitiya's cameras Near Me: approved and merged by Jaeden (PR #49)
+- Jaeden's Report a Camera: approved and merged by Caroline (PR #)
+- Caroline's Fewest-Camera Route: approved by ?
+- Keerthi's recenter button: approved and merged by Caroline (PR #47)
+
+
 # Software Reuse
 
 - Express, better-sqlite3, Leaflet: open source libraries for the server, database access, and the map.
@@ -42,15 +58,41 @@ Caroline - Replaced the dummy camera list with real ALPR camera data from OpenSt
 
 # Agreement minutes with the GTA
 
-- Nov 20: Primary feature for the final sprint. Show the distances to nearby cameras so we have a feature that is directly useful to the user.
-- Nov 30 : Deliverable 04 lost points because dummy data showed the same camera count on every path. The professor requires an additional secondary feature.
-- Dec 1: Confirmed with professor that an AI feature is not required. The team chose fewest camera route as the secondary feature.
+**- Nov 20:** Primary feature for the final sprint. Show the distances to nearby cameras so we have a feature that is directly useful to the user.
+**- Nov 30 :** Deliverable 04 lost points because dummy data showed the same camera count on every path. The professor requires an additional secondary feature.
+**- Dec 1:** Confirmed with professor that an AI feature is not required. The team chose fewest camera route as the secondary feature.
 
 # Takeaways from UX design, software design and implementation
-1. Map and list view:
 
-2. Cameras Near Me:
+## 1. Map and list view
 
-3. Fewest Camera Route:
+<img width="944" height="493" alt="Map and list view SS" src="https://github.com/user-attachments/assets/fc5531b6-f144-4d15-9d9b-b1910ea9c4f1" />
 
-4. Report a camera:
+## 2. Cameras Near Me
+
+<img width="721" height="483" alt="Cameras near me filter SS" src="https://github.com/user-attachments/assets/45cbee35-1c6d-4b60-9772-482f036d2a22" />
+
+## 3. Fewest Camera Route
+
+<img width="406" height="442" alt="Fewest camera route GMU SS" src="https://github.com/user-attachments/assets/ed966e6b-aeb9-41be-83de-53306311a088" />
+
+<img width="356" height="443" alt="Fewest camer route DullesAirport SS" src="https://github.com/user-attachments/assets/960a4652-e414-4729-9dbf-68697277d1cd" />
+
+## 4. Report a camera
+
+<img width="619" height="441" alt="Reporting a camera SS" src="https://github.com/user-attachments/assets/8808c6d6-3cf8-446c-9ac8-f2c595b507b5" />
+
+# Problems caught during design
+1. The map could not show every camera. The data has about 145,0000 cameras. While designing the map we realized sending all of them could freeze the browser. We changed the design so the server only returns cameras inside the visible map area, with a limit on markers, and Cameras Near Me only searches a box around the user before calculating distances.
+2. A box is not a road. Our first route design counted every camera inside each route's rectangle, so routes going through the same area got the same or wrong counts. Before coding the secondary feature, we changed the design to get the actual road path from OSRM and only count cameras within 50 m of that path. Now each route has its own camera count.
+
+# What we learned
+- Real data exposes problems fake data hides. Performance, missing values, and routes that look the same.
+- Small, separate layers made it easy to add features. Fewest Camera Route only needed a new service method and could reuse the existing camera repository.
+- Agreeing on scope with the GTA early could save us time when requirements change.
+
+# What's next 
+- Let users type any address instead of picking from a fixed destination list. 
+- Show the chosen route's line on the map, with the cameras along it highlighted.
+- Hide or gray out cameras that many users reported as removed.
+- Let look further in the list view go past 25 miles.
