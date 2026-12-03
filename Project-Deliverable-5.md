@@ -1,5 +1,5 @@
 # Changelog
-Jaeden - Removed the "Add/Report Cameras" button in menu.html, since the adding and reporting feature was moved to camera.html. It felt more intuitive to put it in the menu that already detects a specific camera.
+Jaeden - Removed the "Add/Report Cameras" button in menu.html and relocated adding and reporting to camera.html. It felt more intuitive to put it in the menu that already detects a specific camera.
 
 # Technology used
 
