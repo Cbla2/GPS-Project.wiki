@@ -43,6 +43,7 @@
 ### Bitiya:
 
 ### Jaeden:
+- Implemented the reporting feature, which is ReportRepository, ReportService, and ReportController
 
 ### Keerthi:
 
