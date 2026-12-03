@@ -24,7 +24,7 @@ Caroline - Replaced the dummy camera list with real ALPR camera data from OpenSt
 
 # Contribution and Design Decisions
 
-# Caroline Barfield (team leader): 
+###  Caroline Barfield (team leader): 
 
 - Real camera data (download.js 100%, importCamera.js 100%) 
 - Leaflet map and cameras in view (index.html map code 60%, cameraController.js 70%, CameraRepository.js 70%)
