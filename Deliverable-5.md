@@ -37,8 +37,20 @@ Caroline - Replaced the dummy camera list with real ALPR camera data from OpenSt
 - Express, better-sqlite3, Leaflet: open source libraries for the server, database access, and the map.
 - OpenStreetMap data (Overpass API): we reused community mapped ALPR camera locations instead of entering cameras by hand.
 - OSRM public demo server: we reused a existing routing engine to get real driving routes instead of writing our own route search.
-- Haversine formula: this is a standard formula that was used in geo.js and CameraService to measure distances on Earth. The list view's degToRad/calculateDistance functions are reused from Ayushman Chaturvedi on dev.to
+- Haversine formula: this is a standard formula that was used in geo.js and CameraService to measure distances on Earth. The list view's degToRad/calculateDistance functions are reused from Ayushman Chaturvedi on dev.to which is credited in the code.
+- Our own code reuse: RouteService reuses CameraRepository.findInArea to get cameras near each route. Cameras Near Me reuses the same method with a box around its user. Report a camera copied the Recent Trips repository/service/controller structure and reuses CameraRepository.findById to check the camera exists. New services and controllers followed the structure of the existing camera files to keep code consistent.
 
 # Agreement minutes with the GTA
 
+- Nov 20: Primary feature for the final sprint. Show the distances to nearby cameras so we have a feature that is directly useful to the user.
+- Nov 30 : Deliverable 04 lost points because dummy data showed the same camera count on every path. The professor requires an additional secondary feature.
+- Dec 1: Confirmed with professor that an AI feature is not required. The team chose fewest camera route as the secondary feature.
+
 # Takeaways from UX design, software design and implementation
+1. Map and list view:
+
+2. Cameras Near Me:
+
+3. Fewest Camera Route:
+
+4. Report a camera:
