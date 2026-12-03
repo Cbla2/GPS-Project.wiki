@@ -22,7 +22,7 @@ After setting up the server, Caroline assigned tasks:
 * Caroline: Server setup, folder structure, and camera details diagram. 
 * Keerthi: Camera ahead alert functionality: AlertService.js(100%), alertController.js(100%), updated app.js(15%), updated navigate.html(100%)
 * Bitiya: I completed all my assigned tasks for the Routes feature, RouteService, RouteRepository, routeController, route-menu.html, and all 4 required diagrams.
-* Jaeden: 
+* Jaeden: Recent trip functionality (100% tripController.js, 100%, TripRepository.js, 100% TripServer.js, script in index.html)
 
 ## Software Reuse
 
