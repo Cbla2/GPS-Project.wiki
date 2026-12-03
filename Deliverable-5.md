@@ -7,6 +7,8 @@
 
 **Mia -** Added the alternate list view for cameras. Allows the user to see cameras in order of increasing distance and navigate to them without swiping through the map. Added functions for latitude/longitude distance calculations since it will be significant for this and future features. 
 
+**Keerthi -** Added a recenter button that allows users to return to their current location on the map at a zoom level of 14. This makes it easier for users to find their location again without having to manually move around the map.
+
 # Technology used
 * Node.js and Express 5: web server and REST API
 
