@@ -3,9 +3,35 @@ Jaeden - Removed the "Add/Report Cameras" button in menu.html and relocated addi
 
 Bitiya - Added search and filter functionality to the nearby cameras list. Users can search by operator or manufacturer and filter by distance radius or known/unknown operators.
 
+Caroline - Replaced the dummy camera list with real ALPR camera data from OpenStreetMap and changed the map to leaflet. Also added download.js and importCameras.js so anyone can rebuild the database.
+
+
 # Technology used
+* Node.js and Express 5: web server and REST API
+
+* SQLite through better-sqlite3: cameras, trips, routes, destinations, and camera_reports tables, with a location index on cameras.
+* Leaflet and OpenStreetMap map tiles: interactive map in the browser.
+* OpenStreetMap Overpass API: source of the real ALPR camera data.
+* OSRM public routing API: real driving route alternatives.
+* Browser geolocation: the user's current location.
+* HTML, CSS, and javacript(fetch API), JSO
+
+# Design patterns
+* Layered architecture: UI(Flock/pages) -> application (controllers, services) -> persistence (repositories, SQLite). 
+* Repository pattern: all SQL is in CameraRepository, RouteRepository, TripRepository, and ReportRepository.
+* Dependency injection: app.js creates each repository and passes it into its service, and passes each service into its controller.
+* Client server/REST: the browser calls /api/cameras, /api/cameras/nearby, /api/routes/destinations, /api/routes/fewest, /api/cameras/:id/reports, and /api/trips and gets JSON back.
 
 # Contribution and Design Decisions
+
+# Caroline Barfield (team leader): 
+
+- Real camera data (download.js 100%, importCamera.js 100%) 
+- Leaflet map and cameras in view (index.html map code 60%, cameraController.js 70%, CameraRepository.js 70%)
+- demo fixes, routes with real camera counts, fewest camera route feature (geo.js 100%, RouteService.getFewestCameraRoutes 100%, routeController.js 60%, RouteRepository destinations 100%, route-menu.html destination dropdown 70%)
+- Fixes to cameras near me (CameraService.getNearbyCameras 30%)
+- 8 design diagrams
+## Design decision: Count a camera on a route only if its within 50 m of the actual road line, not just inside the routes box. Box only counting over counted cameras on nearby parallel roads.
 
 # Software Reuse
 
