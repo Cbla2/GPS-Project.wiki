@@ -14,7 +14,7 @@
 * OpenStreetMap Overpass API: source of the real ALPR camera data.
 * OSRM public routing API: real driving route alternatives.
 * Browser geolocation: the user's current location.
-* HTML, CSS, and javacript(fetch API), JSO
+* HTML, CSS, and javacript(fetch API), JSON
 
 # Design patterns
 * Layered architecture: UI(Flock/pages) -> application (controllers, services) -> persistence (repositories, SQLite). 
