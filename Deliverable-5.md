@@ -31,9 +31,13 @@ Caroline - Replaced the dummy camera list with real ALPR camera data from OpenSt
 - demo fixes, routes with real camera counts, fewest camera route feature (geo.js 100%, RouteService.getFewestCameraRoutes 100%, routeController.js 60%, RouteRepository destinations 100%, route-menu.html destination dropdown 70%)
 - Fixes to cameras near me (CameraService.getNearbyCameras 30%)
 - 8 design diagrams
-## Design decision: Count a camera on a route only if its within 50 m of the actual road line, not just inside the routes box. Box only counting over counted cameras on nearby parallel roads.
 
 # Software Reuse
+
+- Express, better-sqlite3, Leaflet: open source libraries for the server, database access, and the map.
+- OpenStreetMap data (Overpass API): we reused community mapped ALPR camera locations instead of entering cameras by hand.
+- OSRM public demo server: we reused a existing routing engine to get real driving routes instead of writing our own route search.
+- Haversine formula: this is a standard formula that was used in geo.js and CameraService to measure distances on Earth. The list view's degToRad/calculateDistance functions are reused from Ayushman Chaturvedi on dev.to
 
 # Agreement minutes with the GTA
 
