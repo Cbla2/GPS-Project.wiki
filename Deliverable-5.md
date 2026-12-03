@@ -46,6 +46,9 @@
 
 ### Keerthi:
 
+- Implemented a recenter button on the map that allows users to return to their current location at zoom level 14.(100%)
+- Added the button and its functionalities using HTML, CSS, JavaScript, and Leaflet.
+
 ## Code approvals:
 - Mia's list view: approved and merged by Bitiya (PR #50)
 - Bitiya's cameras Near Me: approved and merged by Jaeden (PR #49)
