@@ -94,7 +94,7 @@
 - Real data exposes problems fake data hides. Performance, missing values, and routes that look the same.
 - Small, separate layers made it easy to add features. Fewest Camera Route only needed a new service method and could reuse the existing camera repository.
 - Agreeing on scope with the GTA early could save us time when requirements change.
-- It may not be sufficient to divide functionalities and only verify after the implementation phase, but to meet again after we each design our part to avoid duplicating work that could've been reused in both functionalities.
+- It may not be sufficient to divide functionalities of the overarching feature design and only verify after the implementation phase, but to meet again after we each design our parts to avoid duplicating work that could've been reused in both functionalities.
 
 # What's next 
 - Let users type any address instead of picking from a fixed destination list. 
