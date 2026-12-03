@@ -5,6 +5,7 @@
 
 **Caroline -** Replaced the dummy camera list with real ALPR camera data from OpenStreetMap and changed the map to leaflet. Also added download.js and importCameras.js so anyone can rebuild the database.
 
+**Mia -** Added the alternate list view for cameras. Allows the user to see cameras in order of increasing distance and navigate to them without swiping through the map. Added functions for latitude/longitude distance calculations since it will be significant for this and future features. 
 
 # Technology used
 * Node.js and Express 5: web server and REST API
@@ -33,6 +34,9 @@
 - 8 design diagrams
 
 ### Mia:
+
+- Implemented the list view, leaflet userIcon location tracking, and integrated geographical distance calculations (40% of index.html)
+- 4 design diagrams
 
 ### Bitiya:
 
