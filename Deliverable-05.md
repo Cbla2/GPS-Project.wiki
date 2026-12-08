@@ -43,8 +43,8 @@
 ### Bitiya:
 
 ### Jaeden:
-- Implemented the recent trips feature, which includes tripRepository, TripService, and TripController (all 100%, though lots of the code was from routeRepository, RouteService, and RouteController, with several function changes)
-- Implemented the reporting feature, which is ReportRepository, ReportService, and ReportController (all 100%, same as above). Implemented the UI for the reporting system in camera.html (~75%)
+- Implemented the recent trips feature, which includes tripRepository, TripService, and TripController (all 100%, though lots of the code was from routeRepository, RouteService, and RouteController, with several function changes). Implemented the UI for it in index.html (~10-20% of all the HTML code)
+- Implemented the reporting feature, which includes ReportRepository, ReportService, and ReportController (all 100%, same as above). Implemented the UI for the reporting system in camera.html (~75%)
 - 8 design diagrams: 4 for recent trips, 4 for camera adding and reporting.
 
 ### Keerthi:
